@@ -54,7 +54,7 @@ documentary and institutional films; creative direction and post-production.
 ## Key pages
 
 - Selected work with view counts: https://alnimeri.com/
-- All 35 selected film pages: https://alnimeri.com/work/
+- All 38 selected film pages: https://alnimeri.com/work/
 - Solana videos with their views (from the team's tracker): https://alnimeri.com/work/solana
 - Kinds of work: https://alnimeri.com/#services
 - CV, full credits, published photographs and experience: https://alnimeri.com/cv
@@ -63,7 +63,7 @@ documentary and institutional films; creative direction and post-production.
 
 ## Films
 
-All 35 films with a page on the site, by kind, in the order /work/ hangs them.
+All 38 films with a page on the site, by kind, in the order /work/ hangs them.
 Each line: title, kind (and client where the film names one), the year where
 the post proves it, the published figure, running time; then the film's page
 and the post the figure comes from. No line states a role: roles are on the CV.
@@ -95,6 +95,9 @@ and the post the figure comes from. No line states a role: roles are on the CV.
 - Solana Solstice — Event film, 2024. 917K views on X. Running time 3:07. https://alnimeri.com/work/solana-solstice · figure from https://x.com/solana/status/1870528786984493246
 - DP World at SailGP — Event vlog. Running time 0:59. https://alnimeri.com/work/dp-world-at-sailgp
 - Breakpoint London — Event promo, 2025. 934K views on X. Running time 0:27. https://alnimeri.com/work/breakpoint-london · figure from https://x.com/solana/status/1999380525409296878
+- Breakpoint 2026 — Day One — Event film, 2026. 71K views on X. Running time 2:14. https://alnimeri.com/work/breakpoint-2026-day-one · figure from https://x.com/solana/status/2122276854979510533
+- Breakpoint 2026 — Day Two — Event film, 2026. 61K views on X. Running time 1:36. https://alnimeri.com/work/breakpoint-2026-day-two · figure from https://x.com/solana/status/2122639526656917549
+- Breakpoint 2027 — San Francisco — Event promo, 2026. 363K views on X. Running time 0:44. https://alnimeri.com/work/breakpoint-2027-san-francisco · figure from https://x.com/solana/status/2122671815709368499
 - Solana in 2025 — Year in review, 2025. 389K views on X. Running time 3:11. https://alnimeri.com/work/solana-in-2025 · figure from https://x.com/solana/status/2006212969978351692
 
 ### Documentary & institutional films

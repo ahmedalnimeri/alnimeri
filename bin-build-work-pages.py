@@ -1031,7 +1031,7 @@ idx_schema = {
 
 # the share card prints the count (bin-build-og.py); a new count is a new
 # file name, so no cache can go on showing the old number
-OG_WORK = 'assets/og-work-3.jpg'
+OG_WORK = 'assets/og-work-4.jpg'
 _ogw, _ogh = pixels(OG_WORK)
 idx = (HEAD.format(title='All films', slug='', poster=OG_WORK, ogw=_ogw, ogh=_ogh,
                    og_type='website', skip='Skip to the films', ver=VER, mark=MARK, dver=DVER,

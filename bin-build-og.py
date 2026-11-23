@@ -45,8 +45,8 @@ CARDS = [
     # showing the old one.
     ('og-home-3', '/assets/posters/843280565.jpg', 'I tell stories', 'through visuals.',
      'Ahmed El-Nimeri &middot; Creative director &amp; editor &middot; Dubai'),
-    # a new count is a new file name (og-work-3.jpg), so no cache keeps the old one
-    ('og-work-3', '/assets/posters/1058181870.jpg', f'{WORDS.get(N, N)} films.', 'Brand, event, documentary, music, motion.',
+    # a new count is a new file name (og-work-4.jpg), so no cache keeps the old one
+    ('og-work-4', '/assets/posters/1058181870.jpg', f'{WORDS.get(N, N)} films.', 'Brand, event, documentary, music, motion.',
      'Ahmed El-Nimeri &middot; Selected work &middot; Dubai'),
     # The same rule for the words: assets/* is cached immutable for a year, so a
     # card whose words change is rendered to a new name and the old name gets a

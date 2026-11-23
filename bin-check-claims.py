@@ -92,7 +92,7 @@ RETIRED = ['assets/og.jpg', 'assets/og-home.jpg', 'assets/og-home-2.jpg',
 # (assets/* is cached immutable for a year, so a changed file is a new name).
 # They held no director claim, but the same rule holds: each stays out of
 # assets/, with a 301 to the file that replaced it.
-REPLACED = ['assets/og-work.jpg', 'assets/og-work-2.jpg', 'assets/og-about.jpg',
+REPLACED = ['assets/og-work.jpg', 'assets/og-work-2.jpg', 'assets/og-work-3.jpg', 'assets/og-about.jpg',
             'assets/og-cv.jpg', 'assets/og-solana-90.jpg', 'assets/og-solana-90-2.jpg',
             'assets/og-solana-list-90.jpg', 'assets/og-cv-2.jpg']
 
