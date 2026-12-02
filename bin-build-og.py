@@ -62,7 +62,9 @@ CARDS = [
      'Each linked to its post on X.', 'Ahmed El-Nimeri &middot; Solana &middot; Dubai'),
     ('og-about-2', '/assets/portrait/beach-1280.jpg', 'Rooms, rigs and monitors.', 'And comments on the films.',
      'Ahmed El-Nimeri &middot; About &middot; Dubai'),
-    ('og-cv-2', '/assets/onset/2020-monitor.jpg', 'Eleven years of film.', 'Sudan and the Gulf.',
+    # og-cv-3 (2 Dec 2026): Ahmed asked to drop Sudan as the framing of his experience;
+    # og-cv-2 said "Sudan and the Gulf." and now redirects here.
+    ('og-cv-3', '/assets/onset/2020-monitor.jpg', 'Eleven years of film.', 'Based in Dubai.',
      'Ahmed El-Nimeri &middot; Experience &amp; CV &middot; Dubai'),
 ]
 

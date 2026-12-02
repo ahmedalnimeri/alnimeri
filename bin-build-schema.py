@@ -100,7 +100,7 @@ graph = {"@context": "https://schema.org", "@graph": [
      for key, name, description in [
        ("campaign", "Brand and campaign films", "Direction, cinematography and editing for launches, brand stories and campaigns."),
        ("events", "Event and conference films", "Speaker films, multi-camera coverage and recaps cut on site, for conferences, launches and summits."),
-       ("documentary", "Documentary and institutional films", "Documentary and institutional films in English and Arabic, across Sudan and the Gulf."),
+       ("documentary", "Documentary and institutional films", "Documentary and institutional films in English and Arabic."),
        ("post", "Creative direction and post-production", "Creative direction, editorial, motion, colour and sound.")
      ]] + [film_list]}
 

@@ -100,7 +100,7 @@ CHAPTERS = [
      all_link('events'),
      ['Solana x All In', 'Solana Solstice']),
     ('documentary', 'Documentary &amp; institutional films',
-     'People and places, from eleven years of work across Sudan and the Gulf.',
+     'People and places, from eleven years of work.',
      all_link('documentary'),
      ['Al Doroub', 'Sia x Solana', 'The Greatest Sudanese Sit-In']),
     ('motion', 'Creative direction &amp; post',

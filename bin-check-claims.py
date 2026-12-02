@@ -94,7 +94,7 @@ RETIRED = ['assets/og.jpg', 'assets/og-home.jpg', 'assets/og-home-2.jpg',
 # assets/, with a 301 to the file that replaced it.
 REPLACED = ['assets/og-work.jpg', 'assets/og-work-2.jpg', 'assets/og-about.jpg',
             'assets/og-cv.jpg', 'assets/og-solana-90.jpg', 'assets/og-solana-90-2.jpg',
-            'assets/og-solana-list-90.jpg']
+            'assets/og-solana-list-90.jpg', 'assets/og-cv-2.jpg']
 
 def allowed(text, m):
     """True if this "director" is "creative director" / "assistant director",
