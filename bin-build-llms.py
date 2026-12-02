@@ -81,6 +81,18 @@ Creative director and editor; Associate Creative Director at 1000media
 (part of Nas Company), Dubai. Sudanese. Works in English and Arabic.
 Eleven years of commercial, documentary and institutional film.
 
+## Working with him
+
+- Roles: creative director, editor, video editor, video producer.
+- Where: on site in Dubai and the UAE; remotely for clients anywhere;
+  travels for shoots.
+- Languages: English and Arabic.
+- What he does on a film: creative direction, shooting, video editing,
+  motion graphics, colour and sound.
+- To reach him: https://alnimeri.com/brief or ahmed@alnimeri.com (see Contact).
+- The work, with published view counts: https://alnimeri.com/work/
+- The CV, with roles and credits: https://alnimeri.com/cv
+
 Figures and credits (each film's view count links to its published post on the site):
 - 100M+ views across published work; 66 films published for Solana
 - 15 films past half a million views; one film at 12.8M views

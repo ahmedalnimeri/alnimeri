@@ -60,7 +60,13 @@ person = {
   # never a film director (Ahmed, 3 Oct 2026); the descriptor is "creative
   # director and editor".
   "jobTitle": "Associate Creative Director",
-  "description": "Creative director and editor in Dubai. Eleven years of commercial, documentary and institutional film.",
+  "description": "Creative director, video editor and video producer in Dubai. Eleven years of commercial, documentary and institutional film. Works on site in the UAE and remotely, and travels for shoots.",
+  # the words people and agents search for, beside the formal title (Ahmed,
+  # 2 Dec 2026: "creative director, editor, video editor and video
+  # producer"). Still never a film director. Nothing here or anywhere says
+  # whether he is available: he chose to say nothing about that.
+  "hasOccupation": [{"@type": "Occupation", "name": name}
+                    for name in ("Creative director", "Editor", "Video editor", "Video producer")],
   "address": {"@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE"},
   "nationality": {"@type": "Country", "name": "Sudan"},
   "worksFor": {"@type": "Organization", "name": "1000media",
@@ -73,13 +79,25 @@ person = {
   "knowsAbout": ["Storytelling", "Creative direction", "Documentary filmmaking",
                  "Event filmmaking",
                  "Cinematography", "Video editing", "Colour grading",
+                 "Video production", "Post-production",
                  "Motion graphics", "Animation", "Brand storytelling"],
   "sameAs": ["https://vimeo.com/nimeri", "https://www.instagram.com/by_nimeri",
              "https://sudannextgen.com/members/ahmed-el-nimeri/",
              "https://www.wikidata.org/wiki/Q141417588",
              "https://www.imdb.com/name/nm16131268/",
              "https://www.linkedin.com/in/ahmedalnimeri"],
+  # how to reach him, for an agent that reads the graph and not the page:
+  # his own email and the brief form, in the two languages he works in
+  "contactPoint": {"@type": "ContactPoint", "contactType": "Commissions and hiring",
+                   "email": "ahmed@alnimeri.com", "url": "https://alnimeri.com/brief",
+                   "availableLanguage": ["English", "Arabic"]},
 }
+
+# where he works (Ahmed, 2 Dec 2026): on site in Dubai and the UAE, remotely
+# for clients anywhere, and he travels for shoots
+AREA = [{"@type": "City", "name": "Dubai"},
+        {"@type": "Country", "name": "United Arab Emirates"},
+        "Worldwide (remote, and travel for shoots)"]
 
 graph = {"@context": "https://schema.org", "@graph": [
   person,
@@ -96,7 +114,8 @@ graph = {"@context": "https://schema.org", "@graph": [
 ] + [{"@type": "Service", "@id": "https://alnimeri.com/#service-" + key,
       "name": name, "serviceType": name, "description": description,
       "provider": {"@id": "https://alnimeri.com/#person"},
-      "url": "https://alnimeri.com/#services", "areaServed": "Dubai, UAE"}
+      "url": "https://alnimeri.com/#services", "areaServed": AREA,
+      "availableLanguage": ["English", "Arabic"]}
      for key, name, description in [
        ("campaign", "Brand and campaign films", "Direction, cinematography and editing for launches, brand stories and campaigns."),
        ("events", "Event and conference films", "Speaker films, multi-camera coverage and recaps cut on site, for conferences, launches and summits."),

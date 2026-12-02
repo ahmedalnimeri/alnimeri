@@ -113,8 +113,15 @@ def his_descriptor(text, m):
     """True if this role is his own descriptor, "creative director and editor"
     (the identity line every page's byline uses), not a film's credit."""
     before = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]*>', ' ', text[max(0, m.start() - 60):m.start()])))
-    return (m.group(0).lower() == 'editor'
-            and re.search(r'\bcreative director (?:and|&) ?$', before, re.I) is not None)
+    if m.group(0).lower() != 'editor':
+        return False
+    # llms.txt's own "- Roles:" line lists the roles he takes on (Ahmed,
+    # 2 Dec 2026: creative director, editor, video editor, video producer).
+    # It names no film, so it is his descriptor too.
+    line = text[text.rfind('\n', 0, m.start()) + 1:m.start()]
+    if line.startswith('- Roles: creative director, '):
+        return True
+    return re.search(r'\bcreative director (?:and|&) ?$', before, re.I) is not None
 
 def strip_css_comments(text):
     # keep the line count, so a reported line is still the file's line
