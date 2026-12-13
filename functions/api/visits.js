@@ -51,7 +51,7 @@ const DATACENTER = [
   'palo alto', 'censys', 'shodan', 'cloudflare', 'opendns', 'gtt', '3xk tech',
   'internetbolaget', 'tres teknoloji', 'rego communications', 'datacamp',
   'packethub', 'ipxo', 'stark industries', 'servers.com', 'cloud', 'hosting',
-  'vpn', 'proxy', 'private customer', 'colo', 'llc-', 'ltd-',
+  'vpn', 'proxy', 'private customer', 'colo', 'llc-', 'ltd-', 'custodiandc',
 ];
 
 const esc = (s) =>
