@@ -433,3 +433,11 @@
     margin-top: 2px; padding: 4px 0; border: 0; font-size: 12px; white-space: normal;
   }
 }
+
+/* The home page's films open without a title over them: the heading stays
+   for the document outline and screen readers, out of sight, its "Play the
+   reel" control is gone, and "All films" stands alone at the end of the row */
+#work .chapter__head .slate { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+#work .chapter__head .slate__run { display: none; }
+#work .chapter__head { display: flex; justify-content: flex-end; position: relative; }
+#work .chapter__head .chapter__more { margin-top: 0; }
